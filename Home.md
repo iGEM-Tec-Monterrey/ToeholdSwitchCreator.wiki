@@ -66,6 +66,12 @@ Finally for the installation of Openpyxl you may run the following commands
 conda install xlswriter
 ```
 
+### Run Toehold Switch Creator
+Once you have installed all the software dependencies, you can run Toehold Switch Creator with the following command. Remember to run it on the same directory you have all your input files.
+```bash
+python TH_Creator.py
+```
+
 ## 🍎 MacOS
 
 ### Python 3.7.x
@@ -104,4 +110,10 @@ conda install -c bioconda viennarna
 Finally for the installation of Openpyxl you may run the following command:
 ```bash
 conda install xlswriter
+```
+
+### Run Toehold Switch Creator
+Once you have installed all the software dependencies, you can run Toehold Switch Creator with the following command. Remember to run it on the same directory you have all your input files.
+```bash
+python TH_Creator.py
 ```
