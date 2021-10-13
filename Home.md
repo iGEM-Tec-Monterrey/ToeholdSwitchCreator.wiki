@@ -95,3 +95,13 @@ conda install -c bioconda primedrpa
 Further documentation on PrimedRPA and how to use it can be found on its [GitHub repository](https://github.com/MatthewHiggins2017/bioconda-PrimedRPA). 
 
 ### ViennaRNA
+Install ViennaRNA on your conda environment using the following command:
+```bash
+conda install -c bioconda viennarna
+```
+
+### Openpyxl
+Finally for the installation of Openpyxl you may run the following command:
+```bash
+conda install xlswriter
+```
