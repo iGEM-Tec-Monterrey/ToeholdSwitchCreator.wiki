@@ -87,6 +87,11 @@ conda config --add channels conda-forge
 ```
 For any further documentation on Bioconda revise the following [link](https://bioconda.github.io/user/install.html).
 
-### ViennaRNA
-
 ### PrimedRPA
+You can install PrimedRPA using the following command:
+```bash
+conda install -c bioconda primedrpa
+```
+Further documentation on PrimedRPA and how to use it can be found on its [GitHub repository](https://github.com/MatthewHiggins2017/bioconda-PrimedRPA). 
+
+### ViennaRNA
