@@ -68,6 +68,13 @@ conda install xlswriter
 
 ## 🍎 MacOS
 
+### Python 3.7.x
+Make sure you have the latest version of Python. For that, go to your terminal and type:
+```bash
+python --version
+```
+If you don't have the latest Python version you can follow [this tutorial](https://www.freecodecamp.org/news/python-version-on-mac-update/) for installation.
+
 ### Anaconda
 You can install Anaconda using either the graphical installer or the command-line instructions. The steps to follow are provided in the following [documentation](https://docs.anaconda.com/anaconda/install/mac-os/). Alternatively, you can also install **Miniconda** which is a free minimal installer for conda. Detailed instructions for installing Miniconda are in the following [link](https://conda.io/en/latest/miniconda.html).
 
@@ -79,8 +86,6 @@ conda config --add channels bioconda
 conda config --add channels conda-forge
 ```
 For any further documentation on Bioconda revise the following [link](https://bioconda.github.io/user/install.html).
-
-### Python 3.7.x
 
 ### ViennaRNA
 
