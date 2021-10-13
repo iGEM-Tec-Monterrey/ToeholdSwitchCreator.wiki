@@ -69,7 +69,7 @@ conda install xlswriter
 ## 🍎 MacOS
 
 ### Anaconda
-You can install Anaconda using either the graphical installer or the command-line instructions. The steps to follow are provided in the following [documentation](https://docs.anaconda.com/anaconda/install/mac-os/). 
+You can install Anaconda using either the graphical installer or the command-line instructions. The steps to follow are provided in the following [documentation](https://docs.anaconda.com/anaconda/install/mac-os/). Alternatively, you can also install **Miniconda** which is a free minimal installer for conda. Detailed instructions for installing Miniconda are in the following [link](https://conda.io/en/latest/miniconda.html).
 
 ### Bioconda
 
