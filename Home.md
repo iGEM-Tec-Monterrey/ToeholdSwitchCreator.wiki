@@ -68,4 +68,12 @@ conda install xlswriter
 
 ## 🍎 MacOS
 
+### Anaconda
 
+### Bioconda
+
+### Python 3.7.x
+
+### ViennaRNA
+
+### PrimedRPA
