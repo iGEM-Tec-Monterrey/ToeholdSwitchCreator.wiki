@@ -72,6 +72,13 @@ conda install xlswriter
 You can install Anaconda using either the graphical installer or the command-line instructions. The steps to follow are provided in the following [documentation](https://docs.anaconda.com/anaconda/install/mac-os/). Alternatively, you can also install **Miniconda** which is a free minimal installer for conda. Detailed instructions for installing Miniconda are in the following [link](https://conda.io/en/latest/miniconda.html).
 
 ### Bioconda
+After installing your conda environment (either Anaconda or Miniconda) you will need to add the following channels to set up Bioconda. It's very important to add them in the following order:
+```bash
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+```
+For any further documentation on Bioconda revise the following [link](https://bioconda.github.io/user/install.html).
 
 ### Python 3.7.x
 
