@@ -22,10 +22,10 @@ The software to be installed is the following:
 ## 🐧 Linux / 🌊 Windows
 The necessary software tools can only be run on a MacOS or Linux system. In case of having a computer with Windows 10, it is necessary to install the Windows Subsystem
 for Linux 2 (WSL 2). This subsystem consists of a Linux terminal installed in Windows 10,
-under which the code scripts and bioinformatics packages to be used can be executed, you can find a guide to install said subsystem in the [following link]().
+under which the code scripts and bioinformatics packages to be used can be executed, you can find a guide to install said subsystem in the [following link](https://github.com/DonOrtiz/Multimedia/blob/main/Configuraci%C3%B3n%20WIN10_iGEM.pdf).
 
 ### Anaconda
-The installation of anaconda will vary depending on whether the operating system is pure Linux or a subsystem of this, in the case of the latter you can go to corroborate the installation process of anaconda in the same [link]() that we described previously
+The installation of anaconda will vary depending on whether the operating system is pure Linux or a subsystem of this, in the case of the latter you can go to corroborate the installation process of anaconda in the same [link](https://docs.anaconda.com/anaconda/install/linux/) that we described previously
 ### Bioconda
 To use GUI packages with Debian Linux, you will need to install the following extended dependencies for Qt:
 
